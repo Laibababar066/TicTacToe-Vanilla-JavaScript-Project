@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe Game</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <main>
+        <h1>LETS PLAY</h1>
+        <p id="msg" class="game-msg">Welcome! Enter player names to begin </p>
+        <div class="players">
+  <input type="text" id="playerX" placeholder="Player X Name" />
+  <input type="text" id="playerO" placeholder="Player O Name" />
+</div>
+<div class="player-marks">
+  <p><strong>Player X:</strong> <span id="xName">Player X</span></p>
+  <p><strong>Player O:</strong> <span id="oName">Player O</span></p>
+</div>
+
+    <div class="container">
+    <div class="game">
+    <div class="box"></div>
+    <div class="box"></div>
+    <div class="box"></div>
+    <div class="box"></div>
+    <div class="box"></div>
+    <div class="box"></div>
+    <div class="box"></div>
+    <div class="box"></div>
+    <div class="box"></div>
+  </div>
+</div>
+    <h2 id="msg"></h2>
+   <button id="reset-btn" onclick="reset()">Reset</button>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>
